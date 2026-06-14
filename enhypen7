@@ -1,0 +1,15 @@
+try: 
+    # 1. Take input from the user
+    age_input = input("Please enter your age: ")
+    # 2. Try to convert it to an integer
+    # This will raise a ValueError if it's a decimal, alphabet, or symbol
+    age = int(age_input)
+
+    # 3. Check if the integer is even or odd
+    if age % 2 == 0:
+        print(f"The age {age} is even.")
+    else:
+        print(f"The age {age} is odd.")
+except ValueError:
+    # 4. Handle the error if the input was not an integer
+    print("Error: Invalid input. Please enter a whole number (integer) for age.")
